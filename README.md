@@ -1,0 +1,27 @@
+#Child Safity Solution
+![Screen Shot 2022-07-14 at 12 24 06 PM](https://user-images.githubusercontent.com/69357545/179051115-2420e19e-6237-45a4-bd9c-294839dd7876.png)
+![Screen Shot 2022-07-14 at 12 24 14 PM](https://user-images.githubusercontent.com/69357545/179051134-08814343-e4df-4af2-a3f6-793420ce964f.png)
+![Screen Shot 2022-07-14 at 12 24 34 PM](https://user-images.githubusercontent.com/69357545/179051145-c59fc188-a9a2-4d47-a684-8432944c67ce.png)
+![Screen Shot 2022-07-14 at 12 24 40 PM](https://user-images.githubusercontent.com/69357545/179051154-dc46c033-421d-47d9-8d2c-8e0eec45a94e.png)
+![Screen Shot 2022-07-14 at 12 24 55 PM](https://user-images.githubusercontent.com/69357545/179051167-54ab5ed2-cd14-486f-84c9-acafe4d21e6f.png)
+![Screen Shot 2022-07-14 at 12 25 06 PM](https://user-images.githubusercontent.com/69357545/179051175-fcab1fe1-50ec-4971-8224-9a16f19a3e78.png)
+![Screen Shot 2022-07-14 at 12 25 19 PM](https://user-images.githubusercontent.com/69357545/179051182-9c4841ef-0f29-4dd3-9c1b-4173d99505e0.png)
+![Screen Shot 2022-07-14 at 12 25 25 PM](https://user-images.githubusercontent.com/69357545/179051185-dd44fb55-13c1-4615-a630-1d69afbe3822.png)
+![Screen Shot 2022-07-14 at 12 25 33 PM](https://user-images.githubusercontent.com/69357545/179051197-d5a9c4ef-1938-4eca-8bc2-c0a7a7b61ee9.png)
+![Screen Shot 2022-07-14 at 12 26 22 PM](https://user-images.githubusercontent.com/69357545/179050692-0ce819fe-0162-479a-a1d0-40988ce7fa32.png)
+![Screen Shot 2022-07-14 at 12 26 27 PM](https://user-images.githubusercontent.com/69357545/179050710-551b81c3-18b3-44cc-b503-278302706fb8.png)
+![Screen Shot 2022-07-14 at 12 26 37 PM](https://user-images.githubusercontent.com/69357545/179050727-082bec14-68cb-4b13-add1-8c6099491fc0.png)
+![Screen Shot 2022-07-14 at 12 27 44 PM](https://user-images.githubusercontent.com/69357545/179050737-fb032d66-a285-4a29-9d33-4b8db93dbc95.png)
+![Screen Shot 2022-07-14 at 12 28 46 PM](https://user-images.githubusercontent.com/69357545/179050770-377ab7eb-9c31-45e4-b328-6bff2af60420.png)
+![Screen Shot 2022-07-14 at 12 29 01 PM](https://user-images.githubusercontent.com/69357545/179050794-1c760192-860a-4151-b68f-28d8e2341ddd.png)
+![Screen Shot 2022-07-14 at 12 29 04 PM](https://user-images.githubusercontent.com/69357545/179050806-d97abf89-fb74-49eb-a3fb-6c973be67917.png)
+![Screen Shot 2022-07-14 at 12 29 31 PM](https://user-images.githubusercontent.com/69357545/179050818-40386980-5176-4879-b285-92f0dca7e9df.png)
+![Screen Shot 2022-07-14 at 12 29 37 PM](https://user-images.githubusercontent.com/69357545/179050426-ef106226-df0f-45fa-b046-b482c107e8a9.png)
+![Screen Shot 2022-07-14 at 12 29 44 PM](https://user-images.githubusercontent.com/69357545/179050442-e22c5d06-9aa3-407b-89ef-2d2874d81715.png)
+![Screen Shot 2022-07-14 at 12 29 46 PM](https://user-images.githubusercontent.com/69357545/179050464-23384927-30da-46ea-b29a-f9e56281afd0.png)
+![Screen Shot 2022-07-14 at 12 29 51 PM](https://user-images.githubusercontent.com/69357545/179050486-e37c6ef4-850b-46e2-a2f0-0eb00711f38c.png)
+![Screen Shot 2022-07-14 at 12 29 57 PM](https://user-images.githubusercontent.com/69357545/179050492-ea3ba3ce-0b15-44ec-915f-63661d40357b.png)
+![Screen Shot 2022-07-14 at 12 30 00 PM](https://user-images.githubusercontent.com/69357545/179050494-9b69bde0-65f4-45eb-9fcd-1f68ad644244.png)
+
+
+
